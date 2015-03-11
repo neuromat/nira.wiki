@@ -10,5 +10,12 @@ A página inicial do NIRA (Fig. 2) exibe no menu superior os links Ações Recen
 ![Página inicial do NIRA](http://neuromat.numec.prp.usp.br/relatorio/screenshots/nira/home.png)
 _Fig. 2 - Tela inicial do sistema NIRA_
 
+**Tipos de pedidos**
+
+O NIRA contempla os seguintes tipos de pedidos: equipamentos e bens de consumo, solicitação de reembolsos, diárias, passagens, prestação de serviços e inscrição em eventos.
+
+Todos os pedidos realizados recebem, inicialmente, o status “Open”. A equipe administrativa do projeto é responsável pela atualização do status do pedido quando alguma ação é tomada. Mensagens automáticas são enviadas por email quando o status do pedido for alterado.
+
+É importante destacar que é preciso justificar cada pedido realizado. Esta informação é requerida pela FAPESP.
 
    
