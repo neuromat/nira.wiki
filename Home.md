@@ -1,0 +1,17 @@
+# NIRA - NeuroMat Individual Report of Activities
+## Sobre o NIRA
+O NeuroMat Individual Report of Activities (NIRA) possui dois objetivos. Primeiro, ele irá alimentar automaticamente o relatório anual de atividades do projeto, um documento obrigatório que é apresentado anualmente à Fundação de Amparo à Pesquisa do Estado de São Paulo (FAPESP). Segundo, ele servirá como um elo de ligação entre cada investigador e o corpo administrativo do projeto, especialmente na identificação e no tratamento das necessidades para o curso das atividades relacionadas ao projeto.
+
+A versão 0.1 do NIRA contempla apenas o módulo de pedidos. Neste módulo, os pesquisadores podem realizar pedidos de compras de equipamentos e bens de consumo, solicitar reembolsos, diárias, passagens, prestação de serviços e inscrição em eventos.
+
+Todos os pedidos realizados no sistema são examinados pelo setor administrativo do projeto. É importante destacar que o sistema apenas recebe os pedidos. Cabe a equipe administrativa do projeto definir se eles serão ou não atendidos.
+
+O NIRA ainda está em desenvolvimento, dúvidas, críticas e sugestões podem ser encaminhadas para o e-mail nira@numec.prp.usp.br.
+
+## Como utilizar o NIRA
+O NIRA estabelece três perfis diferentes para o uso do sistema, são eles: Superusuário, Usuário Administrador e Pesquisador. O Superusuário é o usuário que tem acesso a tudo no sistema. Este usuário é o responsável por criar novos usuários. O Usuário Administrador é o responsável por receber, analisar e processar os pedidos que são gerados no sistema. O Pesquisador é o usuário que realiza os pedidos no sistema.
+
+**Uso do NIRA de acordo com o perfil de usuário:**  
+* Superusuário
+* Usuário Administrador
+* Pesquisador
