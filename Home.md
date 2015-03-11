@@ -14,4 +14,4 @@ O NIRA estabelece três perfis diferentes para o uso do sistema, são eles: Supe
 **Uso do NIRA de acordo com o perfil de usuário:**  
 * Superusuário
 * Usuário Administrador
-* Pesquisador
+* [Pesquisador](https://github.com/neuromat/nira/wiki/Pesquisador)
