@@ -44,5 +44,5 @@ _Fig. 7 - Tela para solicitação de passagens_
 
 Todos os campos deste pedido são obrigatórios.
 
-![Página para solicitação de serviços](http://neuromat.numec.prp.usp.br/relatorio/screenshots/nira/servicos.png)
+![Página para solicitação de serviços](http://neuromat.numec.prp.usp.br/relatorio/screenshots/nira/servico.png)
 _Fig. 8 - Tela para solicitação de serviços_
