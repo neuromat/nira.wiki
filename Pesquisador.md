@@ -41,3 +41,9 @@ Todos os campos deste pedido são obrigatórios.
 
 Os campos de preenchimento obrigatório são: _Origem, Destino, Data de saída e Justificativa_. Caso a solicitação de passagens seja para dois trechos (ida e volta), habilite a opção _Ida e Volta_ do campo _Tipo de viagem_ e preencha também o campo _Data de retorno_.
 
+**Solicitação de serviços**
+
+Todos os campos deste pedido são obrigatórios.
+
+![Página para solicitação de serviços](http://neuromat.numec.prp.usp.br/relatorio/screenshots/nira/servicos.png)
+_Fig. 3 - Tela para solicitação de serviços_
