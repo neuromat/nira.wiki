@@ -25,6 +25,7 @@ Os campos de preenchimento obrigatório são: _Nome do evento, Data de início, 
 
 ![Página para solicitação de inscrição em eventos](http://neuromat.numec.prp.usp.br/relatorio/screenshots/nira/eventos.png)
 _Fig. 5 - Tela para solicitação de inscrição em eventos_
+
 **Solicitação de reembolso** 
 
 Todos os campos deste pedido são obrigatórios.
