@@ -37,7 +37,7 @@ Os campos de preenchimento obrigatório são: _Nome do evento, Data de início, 
 
 Todos os campos deste pedido são obrigatórios.
 
-![Página para solicitação de reembolso](http://neuromat.numec.prp.usp.br/relatorio/screenshots/nira/reembolso.png)
+![Página para solicitação de reembolso](http://neuromat.numec.prp.usp.br/relatorio/screenshots/nira/reembolsos.png)
 _Fig. 6 - Tela para solicitação de reembolso_
 
 **Solicitação de passagens**
