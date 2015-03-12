@@ -37,6 +37,9 @@ Os campos de preenchimento obrigatório são: _Nome do evento, Data de início, 
 
 Todos os campos deste pedido são obrigatórios.
 
+![Página para solicitação de reembolso](http://neuromat.numec.prp.usp.br/relatorio/screenshots/nira/reembolso.png)
+_Fig. 6 - Tela para solicitação de reembolso_
+
 **Solicitação de passagens**
 
 Os campos de preenchimento obrigatório são: _Origem, Destino, Data de saída e Justificativa_. Caso a solicitação de passagens seja para dois trechos (ida e volta), habilite a opção _Ida e Volta_ do campo _Tipo de viagem_ e preencha também o campo _Data de retorno_.
