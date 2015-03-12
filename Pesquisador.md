@@ -34,3 +34,10 @@ Este item engloba material permanente e material de consumo, nacional ou importa
 Os campos de preenchimento obrigatório são: Nome do evento, Data de início, Data de término e Justificativa. Caso tenha recebido um convite para participar do evento, utilize o campo Convite para adicionar este documento como um anexo ao pedido.
 
 **Solicitação de reembolso** 
+
+Todos os campos deste pedido são obrigatórios.
+
+**Solicitação de passagens**
+
+Os campos de preenchimento obrigatório são: _Origem, Destino, Data de saída e Justificativa_. Caso a solicitação de passagens seja para dois trechos (ida e volta), habilite a opção _Ida e Volta_ do campo _Tipo de viagem_ e preencha também o campo _Data de retorno_.
+
