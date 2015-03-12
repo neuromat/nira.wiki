@@ -18,4 +18,8 @@ Todos os pedidos realizados recebem, inicialmente, o status “Open”. A equipe
 
 É importante destacar que é preciso justificar cada pedido realizado. Esta informação é requerida pela FAPESP.
 
+**Solicitação de diárias**
+
+Todos os campos deste tipo de pedido são obrigatórios, ou seja, para solicitar diárias é preciso preencher todos os campos (Origem, Destino, Partida, Chegada e Justificativa). O cálculo do total de diárias que serão concedidos a um pesquisador é realizado com base no local de destino e a data/hora da saída e da chegada.
+
    
