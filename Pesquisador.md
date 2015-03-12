@@ -20,8 +20,17 @@ Todos os pedidos realizados recebem, inicialmente, o status “Open”. A equipe
 
 **Solicitação de diárias**
 
-Todos os campos deste pedido são obrigatórios, ou seja, para solicitar diárias é preciso preencher todos os itens (Origem, Destino, Partida, Chegada e Justificativa) desta tela. O cálculo do total de diárias que serão concedidos a um pesquisador é realizado com base no local de destino e a data/hora da saída e da chegada.
+Todos os campos deste pedido são obrigatórios, ou seja, para solicitar diárias é preciso preencher todos os itens (Origem, Destino, Partida, Chegada e Justificativa) desta tela (Fig. 3). O cálculo do total de diárias que serão concedidos a um pesquisador é realizado com base no local de destino e a data/hora da saída e da chegada.
 
 ![Página para solicitação de diárias](http://neuromat.numec.prp.usp.br/relatorio/screenshots/nira/diarias.png)
 _Fig. 3 - Tela para solicitação de diárias_
    
+**Solicitação de equipamentos e bens de consumo**
+
+Este item engloba material permanente e material de consumo, nacional ou importado. Os campos de preenchimento obrigatório são: Descrição, Quantidade e Justificativa. O campo URL serve para que o solicitante auxilie a equipe administrativa a entender o que está sendo solicitado. Insira no campo URL o endereço de alguma página WEB que descreva o material ou até mesmo que comercializa o material solicitado. 
+
+**Solicitação de inscrição em eventos**
+
+Os campos de preenchimento obrigatório são: Nome do evento, Data de início, Data de término e Justificativa. Caso tenha recebido um convite para participar do evento, utilize o campo Convite para adicionar este documento como um anexo ao pedido.
+
+**Solicitação de reembolso** 
