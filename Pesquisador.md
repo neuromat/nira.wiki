@@ -19,6 +19,9 @@ _Fig. 3 - Tela para solicitação de diárias_
 
 Este item engloba material permanente e material de consumo, nacional ou importado. Os campos de preenchimento obrigatório são: _Descrição, Quantidade e Justificativa_. O campo _URL_ serve para que o solicitante auxilie a equipe administrativa a entender o que está sendo solicitado. Insira no campo _URL_ o endereço de alguma página WEB que descreva o material ou que comercializa o material solicitado. 
 
+![Página para solicitação de equipamentos e bens de consumo](http://neuromat.numec.prp.usp.br/relatorio/screenshots/nira/equipamentos.png)
+_Fig. 4 - Tela para solicitação de equipamentos e bens de consumo_
+
 **Solicitação de inscrição em eventos**
 
 Os campos de preenchimento obrigatório são: _Nome do evento, Data de início, Data de término e Justificativa_. Caso tenha recebido um convite para participar do evento, utilize o campo _Convite_ para adicionar este documento como um anexo ao pedido.
