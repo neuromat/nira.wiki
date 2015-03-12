@@ -23,6 +23,8 @@ Este item engloba material permanente e material de consumo, nacional ou importa
 
 Os campos de preenchimento obrigatório são: _Nome do evento, Data de início, Data de término e Justificativa_. Caso tenha recebido um convite para participar do evento, utilize o campo _Convite_ para adicionar este documento como um anexo ao pedido.
 
+![Página para solicitação de inscrição em eventos](http://neuromat.numec.prp.usp.br/relatorio/screenshots/nira/eventos.png)
+_Fig. 5 - Tela para solicitação de inscrição em eventos_
 **Solicitação de reembolso** 
 
 Todos os campos deste pedido são obrigatórios.
