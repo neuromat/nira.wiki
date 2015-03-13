@@ -2,7 +2,7 @@
 
 **Tipos de pedidos**
 
-O NIRA contempla os seguintes tipos de pedidos: equipamentos e bens de consumo, solicitação de reembolsos, diárias, passagens, prestação de serviços e inscrição em eventos. Estas informações podem ser vistas no link _Pedido_, conforme pode ser visto na figura abaixo: 
+O NIRA contempla os seguintes tipos de pedidos: equipamentos e bens de consumo, solicitação de reembolsos, diárias, passagens, prestação de serviços e inscrição em eventos. Estas informações podem ser vistas no link _Pedido_: 
 
 ![Opções que são exibidas ao pressionar o link Pedidos](http://neuromat.numec.prp.usp.br/relatorio/screenshots/nira/menu_pedidos.png)
 
