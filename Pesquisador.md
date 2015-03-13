@@ -8,7 +8,7 @@ O NIRA contempla os seguintes tipos de pedidos: equipamentos e bens de consumo, 
 
 _Fig. 3 - Opções que são exibidas ao pressionar o link Pedidos_
 
-Conforme pode ser visto na Fig. 3, o menu exibe três links por tipo de pedido: _"Nome do pedido"_, _Adicionar_ e _Alterar_. Ao clicar no _"Nome do pedido"_ será listado todos os pedidos (do tipo selecionado) feito pelo usuário. Ao clicar em Adicionar o usuário será direcionado para a página de criação de um novo pedido. A opção _Alterar_ direciona o usuário para uma página que lista todos os pedidos feitos por ele. 
+Conforme pode ser visto na Fig. 3, o menu exibe três links por tipo de pedido: _"Nome do pedido"_, _Adicionar_ e _Alterar_. O link que exibe o _"Nome do pedido"_ lista todos os pedidos (do tipo selecionado) feito pelo usuário, além de incluir um botão para a criação de um novo pedido. O link _Adicionar_ direciona o usuário para a página de criação de um novo pedido. A opção _Alterar_ direciona o usuário para uma página que lista todos os pedidos e também inclui um botão para a criação de um novo pedido. 
 
 Todos os pedidos realizados recebem, inicialmente, o status “Aberto”. A equipe administrativa do projeto é responsável pela atualização do status do pedido. Quando alguma ação é tomada, a equipe administrativa altera o status do pedido. Esta ação resulta no envio de uma mensagem automática para o usuário requisitante.
 
