@@ -9,6 +9,7 @@ Todos os pedidos realizados recebem, inicialmente, o status “Aberto”. A equi
 É importante destacar que é preciso justificar cada pedido realizado. Esta informação é requerida pela FAPESP.
 
 ![Opções que são exibidas ao pressionar o link Pedidos](http://neuromat.numec.prp.usp.br/relatorio/screenshots/nira/menu_pedidos.png)
+
 _Fig. 3 - Opções que são exibidas ao pressionar o link Pedidos_
 
 **Solicitação de diárias**
