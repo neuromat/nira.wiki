@@ -16,7 +16,7 @@ O NIRA estabelece três perfis diferentes para o uso do sistema, são eles: Supe
 * Usuário Administrador
 * [Pesquisador](https://github.com/neuromat/nira/wiki/Pesquisador)
 
-Para utilizar o NIRA é preciso ter um usuário e uma senha. Como nem sempre é possível ter o usuário que requisita utilizar o sistema ao lado de um usuário já cadastrado no sistema e com perfil de Superusuário, o que normalmente acontece é a troca de emails para solicitar as credenciais de acesso e para o envio de uma senha temporária. Por conta disso, no primeiro acesso de um novo usuário será exibido uma tela (Fig. 1) onde será solicitado a alteração da senha.    
+Para utilizar o NIRA é preciso ter um usuário e uma senha. Como nem sempre é possível ter o usuário que requisita utilizar o sistema ao lado de um usuário já cadastrado no sistema e com perfil de Superusuário, o que normalmente acontece é a troca de emails para a solicitação das credenciais de acesso e para o envio de uma senha temporária. Por conta disso, no primeiro acesso de um novo usuário será exibido uma tela (Fig. 1) onde será solicitado a alteração da senha.    
 
 ![Tela para troca de senha](http://neuromat.numec.prp.usp.br/relatorio/screenshots/nira/trocar_senha.png)
 _Fig. 1 - Tela para realização da troca de senha._
