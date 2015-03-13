@@ -14,7 +14,7 @@ Todos os pedidos realizados recebem, inicialmente, o status “Aberto”. A equi
 
 É importante destacar que é preciso justificar cada pedido realizado. Esta informação é requerida pela FAPESP.
 
-**Tipos de pedidos**
+## Tipos de pedidos
 
 **Solicitação de diárias**
 
