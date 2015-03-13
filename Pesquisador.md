@@ -18,7 +18,7 @@ Todos os pedidos realizados recebem, inicialmente, o status “Aberto”. A equi
 
 **Solicitação de diárias**
 
-Todos os campos deste pedido são obrigatórios, ou seja, para solicitar diárias é preciso preencher todos os itens (_Origem, Destino, Partida, Chegada e Justificativa_) desta tela (Fig. 4). O cálculo do total de diárias que serão concedidos a um pesquisador é realizado com base no local de destino e a data/hora da saída e da chegada.
+Todos os campos deste pedido são obrigatórios, ou seja, para solicitar diárias é preciso preencher todos os itens (_Origem, Destino, Partida, Chegada e Justificativa_). O cálculo do total de diárias que serão concedidos a um pesquisador é realizado com base no local de destino e a data/hora da saída e da chegada.
 
 ![Página para solicitação de diárias](http://neuromat.numec.prp.usp.br/relatorio/screenshots/nira/diarias.png)
 _Fig. 4 - Tela para solicitação de diárias_
