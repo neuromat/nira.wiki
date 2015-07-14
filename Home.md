@@ -2,9 +2,9 @@
 ## Sobre o NIRA
 O NeuroMat Individual Report of Activities (NIRA) possui dois objetivos. Primeiro, ele irá alimentar automaticamente o relatório anual de atividades do projeto, um documento obrigatório que é apresentado anualmente à Fundação de Amparo à Pesquisa do Estado de São Paulo (FAPESP). Segundo, ele servirá como um elo de ligação entre cada investigador e o corpo administrativo do projeto, especialmente na identificação e no tratamento das necessidades para o curso das atividades relacionadas ao projeto.
 
-A versão 0.1 do NIRA contempla apenas o módulo de pedidos. Neste módulo, os pesquisadores podem realizar pedidos de compras de equipamentos e bens de consumo, solicitar reembolsos, diárias, passagens, prestação de serviços e inscrição em eventos.
+A versão 0.2 do NIRA contempla os seguintes módulos: pedidos, atividades do projeto e disseminação. No módulo de pedidos os pesquisadores podem realizar pedidos de compras de equipamentos e bens de consumo, solicitar reembolsos, diárias, passagens, prestação de serviços e inscrição em eventos. Todos os pedidos realizados no sistema são examinados pelo setor administrativo do projeto. É importante destacar que o sistema apenas recebe os pedidos, cabe a equipe administrativa do projeto definir se eles serão ou não atendidos. O módulo atividades do projeto recebe as informações referente aos eventos, seminários e treinamentos que foram realizadas pelo CEPID. O módulo disseminação armazena as notícias sobre o NeuroMat que foram veiculados em diferentes meios de comunicação, interno ou externo.
 
-Todos os pedidos realizados no sistema são examinados pelo setor administrativo do projeto. É importante destacar que o sistema apenas recebe os pedidos. Cabe a equipe administrativa do projeto definir se eles serão ou não atendidos.
+Os módulos atividades do projeto e disseminação são utilizados exclusivamente para alimentar o relatório científico. Cada módulo gera uma ou mais tabelas. Essas tabelas podem ser geradas inserindo uma data de inicio e uma data de término, o que permite a geração de relatórios por períodos.      
 
 O NIRA ainda está em desenvolvimento, dúvidas, críticas e sugestões podem ser encaminhadas para o e-mail nira@numec.prp.usp.br.
 
